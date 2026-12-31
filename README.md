@@ -1,8 +1,8 @@
 # ResumeAtlas #
 
-Version : 1.0.0
+Version : 1.0.1
 
-NodeAtlas : 3.0.0
+NodeAtlas : 3.0.2
 
 **For an international version of this README.md, [see below](#international-version).**
 
@@ -24,7 +24,7 @@ Pour modifier le site avec un rendu en temps réel, placez-vous dans le dossier 
 cd sources/
 ```
 
-Installez les dépendances du projet. NodeAtlas 3.0.0 est déclaré dans `package.json` :
+Installez les dépendances du projet. NodeAtlas 3.0.2 est déclaré dans `package.json` :
 
 ```bash
 npm install
@@ -43,7 +43,7 @@ Les deux pages sont accessibles aux adresses suivantes :
 - *http://localhost:7777/*
 - *http://localhost:7777/en/*
 
-NodeAtlas 3.0.0 nécessite Node.js `^20.19.0`, `^22.13.0` ou `>= 24`.
+NodeAtlas 3.0.2 nécessite Node.js `^20.19.0`, `^22.13.0` ou `>= 24`.
 
 
 
@@ -97,9 +97,9 @@ Vous pouvez voir ce dépôt en fonctionnement à l'adresse : [http://bruno.lesie
 
 ## International Version ##
 
-Version: 1.0.0
+Version: 1.0.1
 
-NodeAtlas: 3.0.0
+NodeAtlas: 3.0.2
 
 ### Overview ###
 
@@ -117,7 +117,7 @@ To edit the website with real-time rendering, go to the `sources/` directory:
 cd sources/
 ```
 
-Install the project dependencies. NodeAtlas 3.0.0 is declared in `package.json`:
+Install the project dependencies. NodeAtlas 3.0.2 is declared in `package.json`:
 
 ```bash
 npm install
@@ -136,7 +136,7 @@ The two pages are available at the following addresses:
 - *http://localhost:7777/*
 - *http://localhost:7777/en/*
 
-NodeAtlas 3.0.0 requires Node.js `^20.19.0`, `^22.13.0`, or `>= 24`.
+NodeAtlas 3.0.2 requires Node.js `^20.19.0`, `^22.13.0`, or `>= 24`.
 
 
 
